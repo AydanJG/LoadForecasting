@@ -25,7 +25,7 @@ def main():
             region=DEFAULT_REGION
         )
         
-        print("\n📊 Data Collection Complete!")
+        print("\nData Collection Complete!")
         print(f"\nDataFrame Shape: {unified_data.shape}")
         print(f"\nColumns in unified dataset:")
         for i, col in enumerate(unified_data.columns, 1):

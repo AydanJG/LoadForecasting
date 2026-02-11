@@ -2,7 +2,7 @@
 
 A Python application to collect electricity load data from GridStatus API and weather data from Open-Meteo, with automatic temporal feature engineering.
 
-## ✨ Features
+## Features
 
 - **GridStatus API Integration**: Real-time electricity load data from multiple ISO markets (CAISO, PJM, ERCOT, etc.)
 - **Weather Data Collection**: Free weather data from Open-Meteo API (temperature, humidity, cloudcover, precipitation, wind)
@@ -13,7 +13,7 @@ A Python application to collect electricity load data from GridStatus API and we
 - **Unified Dataset**: Automatic merging of load and weather data into a single dataframe
 - **Data Export**: CSV output for model training
 
-## 📋 Data Features Collected
+## Data Features Collected
 
 ### Load Data
 - `timestamp`: Date and time
@@ -36,7 +36,7 @@ A Python application to collect electricity load data from GridStatus API and we
 - `precipitation`: Rainfall in mm
 - `wind_speed`: Wind speed in m/s
 
-## 🚀 Quick Start
+## Quick Start
 
 ### 1. Install Dependencies
 ```bash
@@ -75,7 +75,7 @@ python visualize_features.py
 
 Displays temporal feature distributions and cyclical encoding explanations.
 
-## 📊 Project Structure
+## Project Structure
 
 ```
 LoadForecasting/
@@ -99,7 +99,7 @@ LoadForecasting/
     └── unified_load_data.csv   # Output unified dataset
 ```
 
-## 🔧 Customization
+## Customization
 
 ### Change Market
 Edit `run_data_collection.py`:
@@ -127,7 +127,7 @@ unified_data = collect_and_integrate_data(
 )
 ```
 
-## 📈 Example Usage
+## Example Usage
 
 ### Load and Explore Data
 ```python
@@ -158,7 +158,7 @@ hour_cycle_sin = df['hour_sin']
 hour_cycle_cos = df['hour_cos']
 ```
 
-## 📖 Cyclical Feature Explanation
+## Cyclical Feature Explanation
 
 Cyclical features prevent artificial discontinuities in your data:
 
@@ -183,7 +183,7 @@ Hour 12: (sin=0.00, cos=-1.00)
 Hour 18: (sin=-1.00, cos=0.00)
 Hour 23: (sin=-0.26, cos=0.97) ← Close to Hour 0!
 
-## 🔌 API Details
+## API Details
 
 ### GridStatus API
 - **Source**: https://github.com/kmax12/gridstatus
@@ -196,7 +196,7 @@ Hour 23: (sin=-0.26, cos=0.97) ← Close to Hour 0!
 - **No API key required**: Free historical weather data
 - **Coverage**: Worldwide, historical data available
 
-## 🐛 Troubleshooting
+## Troubleshooting
 
 ### GridStatus API Error
 ```
@@ -214,7 +214,7 @@ Error: 401 Unauthorized
 - Open-Meteo should work without issues (free, no key)
 - Verify latitude/longitude are valid coordinates
 
-## 📝 Output Format
+## Output Format
 
 The unified dataset is saved as CSV with structure:
 
@@ -224,7 +224,7 @@ The unified dataset is saved as CSV with structure:
 
 Perfect for training machine learning forecasting models!
 
-## 🎯 Next Steps
+## Next Steps
 
 1. ✅ Collect load and weather data
 2. ✅ Create temporal features
@@ -233,7 +233,7 @@ Perfect for training machine learning forecasting models!
 5. ⏭️ Train ML models (Linear Regression, Random Forest, LSTM, etc.)
 6. ⏭️ Deploy real-time forecasting service
 
-## 📞 Support
+## Support
 
 For issues with the code, check the individual module docstrings or create an issue.
 
@@ -243,4 +243,4 @@ For API issues:
 
 ---
 
-**Status**: ✅ Ready to use for data collection and integration!
+**Status**: Ready to use for data collection and integration!

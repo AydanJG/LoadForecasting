@@ -203,4 +203,4 @@ score = model.score(X_test, y_test)
 print(f"R² Score: {score:.4f}")
 ```
 
-Happy forecasting! 🚀
+Happy forecasting.

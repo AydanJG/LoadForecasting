@@ -1,17 +1,17 @@
-# Project Setup Complete ✅
+# Project Setup Complete
 
 Your electricity load forecasting project has been streamlined and is ready to use!
 
-## 📁 Project Structure
+## Project Structure
 
 ```
 LoadForecasting/
-├── 📜 README.md                      # Full documentation
-├── 📜 QUICKSTART.md                  # Quick reference guide
-├── 🐍 run_data_collection.py         # Main script: collect & integrate data
-├── 🐍 analyze_data.py                # Analyze and explore data
-├── 🐍 visualize_features.py          # Visualize temporal features
-├── 📋 requirements.txt               # Python dependencies
+├── README.md                      # Full documentation
+├── QUICKSTART.md                  # Quick reference guide
+├── run_data_collection.py         # Main script: collect & integrate data
+├── analyze_data.py                # Analyze and explore data
+├── visualize_features.py          # Visualize temporal features
+├── requirements.txt               # Python dependencies
 ├── .env.example                      # Configuration (API key included)
 ├── .gitignore                        # Git ignore rules
 │
@@ -29,7 +29,7 @@ LoadForecasting/
     └── (output CSV files created here)
 ```
 
-## 🚀 Getting Started
+## Getting Started
 
 ### 1. Install Dependencies
 ```bash
@@ -56,17 +56,17 @@ python analyze_data.py
 python visualize_features.py
 ```
 
-## ✨ Key Features
+## Key Features
 
-✅ **GridStatus API Integration** - Real electricity market data  
-✅ **Free Weather Data** - Open-Meteo API (no key needed)  
-✅ **Temporal Features** - Hour, day, month with cyclical encoding  
-✅ **Weather Features** - Temperature, humidity, cloudcover, precipitation  
-✅ **Cyclical Encoding** - Sin/cos transforms avoid discontinuities  
-✅ **Unified Output** - Single CSV with all features  
-✅ **Easy to Customize** - Change market, location, time period  
+- **GridStatus API Integration** - Real electricity market data  
+- **Free Weather Data** - Open-Meteo API (no key needed)  
+- **Temporal Features** - Hour, day, month with cyclical encoding  
+- **Weather Features** - Temperature, humidity, cloudcover, precipitation  
+- **Cyclical Encoding** - Sin/cos transforms avoid discontinuities  
+- **Unified Output** - Single CSV with all features  
+- **Easy to Customize** - Change market, location, time period  
 
-## 📊 Data Collected
+## Data Collected
 
 ### Load Data
 - Electricity demand (MW) - your target variable for forecasting
@@ -87,7 +87,7 @@ python visualize_features.py
 - Precipitation (mm)
 - Wind speed (m/s)
 
-## 🔧 Customization
+## Customization
 
 ### Change Market
 Edit `run_data_collection.py`:
@@ -107,15 +107,15 @@ latitude=37.77, longitude=-122.41    # San Francisco
 days_back=30   # Change to 90, 180, or more
 ```
 
-## 📈 Data Quality
+## Data Quality
 
 The unified dataset includes:
-- ✅ No artificial time gaps (same frequency for all sources)
-- ✅ No missing values (interpolated)
-- ✅ Validated ranges for all features
-- ✅ Cyclical encoding preventing ML model confusion
+- No artificial time gaps (same frequency for all sources)
+- No missing values (interpolated)
+- Validated ranges for all features
+- Cyclical encoding preventing ML model confusion
 
-## 🎯 Next Steps
+## Next Steps
 
 After data collection, you can:
 
@@ -141,12 +141,12 @@ model = RandomForestRegressor()
 model.fit(X, y)
 ```
 
-## 🔑 API Keys
+## API Keys
 
 **GridStatus**: `c99f011adb6243499da200104b6c9d81` (already configured)
 **Open-Meteo**: No key required (free service)
 
-## 📞 Support
+## Support
 
 - GridStatus: https://github.com/kmax12/gridstatus
 - Open-Meteo: https://open-meteo.com/en/docs
@@ -154,6 +154,6 @@ model.fit(X, y)
 
 ---
 
-**Status**: ✅ Ready to collect and analyze electricity load forecasting data!
+**Status**: Ready to collect and analyze electricity load forecasting data!
 
 **Created**: January 26, 2026

@@ -1,12 +1,12 @@
-# 🚀 ELECTRICITY LOAD FORECASTING PROJECT
+# Electricity Load Forecasting Project
 
-## ✅ Project Complete - Ready to Use!
+## Project Complete - Ready to Use!
 
 Your electricity load forecasting project has been set up with all requested features.
 
 ---
 
-## 📖 Documentation
+## Documentation
 
 Start here based on what you need:
 
@@ -17,7 +17,7 @@ Start here based on what you need:
 
 ---
 
-## 🏃 Quick Commands
+## Quick Commands
 
 ### Test Installation
 ```bash
@@ -41,9 +41,9 @@ python visualize_features.py
 
 ---
 
-## 📋 What's Included
+## What's Included
 
-### ✅ COMPLETED TASKS:
+### Completed Tasks
 - [x] GridStatus API integration (configured with your API key)
 - [x] Weather data collection from Open-Meteo API (free, no key)
 - [x] Temporal features with cyclical encoding (sin/cos transforms)
@@ -53,7 +53,7 @@ python visualize_features.py
 - [x] Data analysis scripts
 - [x] Comprehensive documentation
 
-### 📊 DATA FEATURES:
+### Data Features
 
 **Load Data:**
 - `load_mw` - Electricity demand (your target variable)
@@ -69,7 +69,7 @@ python visualize_features.py
 
 ---
 
-## 🎯 FEATURES EXPLAINED
+## Features Explained
 
 ### Cyclical Temporal Encoding
 Prevents artificial discontinuities in ML models:
@@ -85,7 +85,7 @@ Prevents artificial discontinuities in ML models:
 
 ---
 
-## 📁 PROJECT FILES
+## Project Files
 
 ### Core Scripts
 | File | Purpose |
@@ -114,7 +114,7 @@ Prevents artificial discontinuities in ML models:
 
 ---
 
-## 🔑 CONFIGURATION
+## Configuration
 
 **GridStatus API Key**: Already configured in `.env.example`
 ```
@@ -129,7 +129,7 @@ c99f011adb6243499da200104b6c9d81
 
 ---
 
-## 📊 OUTPUT DATA STRUCTURE
+## Output Data Structure
 
 Your unified CSV will have:
 
@@ -142,7 +142,7 @@ Perfect for training ML forecasting models!
 
 ---
 
-## 🎓 NEXT STEPS
+## Next Steps
 
 After data collection:
 
@@ -154,7 +154,7 @@ After data collection:
 
 ---
 
-## 🛠️ CUSTOMIZATION
+## Customization
 
 ### Different Market
 ```python
@@ -173,7 +173,7 @@ days_back=90  # 3 months instead of 1 month
 
 ---
 
-## 🤔 QUESTIONS?
+## Questions?
 
 - **GridStatus**: https://github.com/kmax12/gridstatus
 - **Open-Meteo**: https://open-meteo.com/en/docs
@@ -181,19 +181,19 @@ days_back=90  # 3 months instead of 1 month
 
 ---
 
-## ✨ HIGHLIGHTS
+## Highlights
 
-✅ Real electricity market data from GridStatus  
-✅ Free weather data (no API key required)  
-✅ Cyclical temporal features (no ML discontinuities)  
-✅ Automatic data integration & merging  
-✅ Clean, production-ready code  
-✅ Comprehensive documentation  
-✅ Easy to customize & extend  
+- Real electricity market data from GridStatus  
+- Free weather data (no API key required)  
+- Cyclical temporal features (no ML discontinuities)  
+- Automatic data integration & merging  
+- Clean, production-ready code  
+- Comprehensive documentation  
+- Easy to customize & extend  
 
 ---
 
-## 🚀 READY TO START?
+## Ready to Start?
 
 ```bash
 # 1. Install dependencies
@@ -212,6 +212,6 @@ python analyze_data.py
 python visualize_features.py
 ```
 
-**Output**: `data/unified_load_data.csv` ✅
+**Output**: `data/unified_load_data.csv`
 
-Happy forecasting! 📈
+Happy forecasting.
